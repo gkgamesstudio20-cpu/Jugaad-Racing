@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jugaad Racing – No Rules. Only Jugaad!</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-jugaad">JUGAAD</span>
+      <span class="logo-racing">RACING</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#vehicles">Vehicles</a></li>
+      <li><a href="#gameplay">Gameplay</a></li>
+      <li><a href="#leaderboard">Leaderboard</a></li>
+    </ul>
+    <a href="#download" class="nav-cta">Download Free</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features" class="mm-link">Features</a></li>
+      <li><a href="#vehicles" class="mm-link">Vehicles</a></li>
+      <li><a href="#gameplay" class="mm-link">Gameplay</a></li>
+      <li><a href="#leaderboard" class="mm-link">Leaderboard</a></li>
+      <li><a href="#download" class="mm-link mm-cta">Download Free</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-road"></div>
+      <div class="hero-lane lane1"></div>
+      <div class="hero-lane lane2"></div>
+      <div class="hero-lane lane3"></div>
+    </div>
+
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <span>🏁 WRONG WAY IS THE RIGHT WAY</span>
+        <span>🛺 HORN OK PLEASE</span>
+        <span>🔥 NO RULES. ONLY JUGAAD</span>
+        <span>🚛 SAFETY KYA HAI?</span>
+        <span>⚡ DESI POWER ACTIVATED</span>
+        <span>🏆 INDIA'S CRAZIEST ROAD RACING GAME</span>
+        <span>🏁 WRONG WAY IS THE RIGHT WAY</span>
+        <span>🛺 HORN OK PLEASE</span>
+        <span>🔥 NO RULES. ONLY JUGAAD</span>
+        <span>🚛 SAFETY KYA HAI?</span>
+        <span>⚡ DESI POWER ACTIVATED</span>
+        <span>🏆 INDIA'S CRAZIEST ROAD RACING GAME</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">INDIA'S CRAZIEST ROAD RACING GAME</div>
+      <h1 class="hero-title reveal delay-1">
+        <span class="title-jugaad">JUGAAD</span>
+        <span class="title-racing">RACING</span>
+      </h1>
+      <p class="hero-tagline reveal delay-2">NO RULES. <em>ONLY JUGAAD!</em></p>
+      <p class="hero-desc reveal delay-3">
+        Race through chaotic Indian streets. Dodge autos, jugaad trucks, wrong-way bikers and flying tyres.<br/>
+        Upgrade your desi ride. Become the Jugaad Legend.
+      </p>
+      <div class="hero-btns reveal delay-4">
+        <a href="#download" class="btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Now
+        </a>
+        <a href="#gameplay" class="btn-secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Watch Trailer
+        </a>
+      </div>
+      <div class="hero-stores reveal delay-5">
+        <a href="#" class="store-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.5c.3.17.64.26 1 .26.42 0 .85-.12 1.22-.37l14.5-8.37-3.14-3.14L3.18 23.5zm17.46-12.68L17.5 9.5l3.11-3.11.05-.03c.94.55.94 1.98.03 2.96l-.05.5zM2 2.06l13.95 13.96L2 22.93V2.06zm15.5 8.08L4.39 1.08C4.02.83 3.59.71 3.17.71c-.36 0-.7.09-1 .26L15.86 13.5l1.64-3.36z"/></svg>
+          Google Play
+        </a>
+        <a href="#" class="store-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-rating">
+      <div class="rating-badge">13+</div>
+      <span>TEEN PLAYERS</span>
+    </div>
+
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <section class="features-strip">
+    <div class="features-strip-inner">
+      <div class="feature-chip">
+        <span class="chip-icon">🏁</span>
+        <div>
+          <strong>Insane Races</strong>
+          <small>Street mayhem</small>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-chip">
+        <span class="chip-icon">🔧</span>
+        <div>
+          <strong>Jugaad Vehicles</strong>
+          <small>4 desi rides</small>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-chip">
+        <span class="chip-icon">⚙️</span>
+        <div>
+          <strong>Epic Upgrades</strong>
+          <small>Pimp your ride</small>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-chip">
+        <span class="chip-icon">📍</span>
+        <div>
+          <strong>Desi Locations</strong>
+          <small>Real India vibes</small>
+        </div>
+      </div>
+      <div class="feature-divider"></div>
+      <div class="feature-chip">
+        <span class="chip-icon">🏆</span>
+        <div>
+          <strong>Leaderboards</strong>
+          <small>& Rewards</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMEPLAY SECTION -->
+  <section class="gameplay-section" id="gameplay">
+    <div class="section-label">GAMEPLAY</div>
+    <h2 class="section-title reveal">PURE <span class="accent">DESI</span> CHAOS</h2>
+    <p class="section-sub reveal delay-1">Race through Delhi's most insane traffic. Honk to overtake. Nitro to escape. Miss everyone by centimetres.</p>
+
+    <div class="gameplay-showcase reveal delay-2">
+      <div class="gameplay-screen">
+        <!-- HUD mockup -->
+        <div class="hud-top">
+          <div class="hud-left">
+            <div class="hud-pos">POS. <strong>3/6</strong></div>
+            <div class="hud-dist">DIST. <strong>45%</strong></div>
+          </div>
+          <div class="hud-center">
+            <div class="honk-bar">
+              <div class="honk-fill"></div>
+            </div>
+            <div class="honk-label">🔊 HONK TO OVERTAKE!</div>
+          </div>
+          <div class="hud-right">
+            <div class="hud-speed">148 <span>KM/H</span></div>
+            <div class="hud-time">⏱ 01:23.456</div>
+          </div>
+        </div>
+        <div class="gameplay-road-scene">
+          <div class="road-lines">
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+            <div class="road-line"></div>
+          </div>
+          <div class="traffic-auto">🛺</div>
+          <div class="traffic-truck">🚛</div>
+          <div class="traffic-bus">🚌</div>
+          <div class="player-car">🏎️</div>
+          <div class="nitro-flame left"></div>
+          <div class="nitro-flame right"></div>
+        </div>
+        <div class="hud-bottom">
+          <div class="honk-btn">📢 HONK!</div>
+          <div class="controls">
+            <button class="ctrl-btn">◀</button>
+            <button class="ctrl-btn">▶</button>
+          </div>
+          <div class="nitro-bar-wrap">
+            <div class="nitro-label">💉 NITRO</div>
+            <div class="nitro-bar">
+              <div class="nitro-fill"></div>
+            </div>
+          </div>
+          <div class="gas-pedal">⬆</div>
+        </div>
+        <div class="combo-display">
+          <div class="combo-x">×2</div>
+          <div class="combo-label">COMBO</div>
+          <div class="combo-scores">
+            <div>OVERTAKE <span class="score-plus">+50</span></div>
+            <div>NEAR MISS <span class="score-plus">+20</span></div>
+          </div>
+        </div>
+        <div class="leaderboard-mini">
+          <div>1 RDX_ROHIT</div>
+          <div>2 STREET_KING</div>
+          <div class="lb-you">3 HORN HERO</div>
+          <div>4 SPEED_DEMON</div>
+          <div>5 NITRO_NINJA</div>
+          <div>6 CRAZY_RACER</div>
+        </div>
+      </div>
+
+      <div class="gameplay-features">
+        <div class="gf-item reveal delay-1">
+          <div class="gf-icon">🔊</div>
+          <div>
+            <h3>Honk System</h3>
+            <p>Build your honk meter and unleash sonic overtakes. Classic Indian road etiquette — amplified.</p>
+          </div>
+        </div>
+        <div class="gf-item reveal delay-2">
+          <div class="gf-icon">💉</div>
+          <div>
+            <h3>Nitro Boost</h3>
+            <p>Charge up and blast through traffic at impossible speeds. Blue flames mandatory.</p>
+          </div>
+        </div>
+        <div class="gf-item reveal delay-3">
+          <div class="gf-icon">🎯</div>
+          <div>
+            <h3>Near-Miss Combos</h3>
+            <p>The closer you brush past traffic, the higher your score multiplier. Risk = Reward.</p>
+          </div>
+        </div>
+        <div class="gf-item reveal delay-4">
+          <div class="gf-icon">🗺️</div>
+          <div>
+            <h3>Desi Locations</h3>
+            <p>Race past India Gate, busy bazaars, highway dhabas and narrow gullies. Real India, max chaos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VEHICLES SECTION -->
+  <section class="vehicles-section" id="vehicles">
+    <div class="section-label">VEHICLES</div>
+    <h2 class="section-title reveal">CHOOSE YOUR <span class="accent">RIDE</span></h2>
+    <p class="section-sub reveal delay-1">Four legendary jugaad machines. Each with its own personality, pain, and potential.</p>
+
+    <div class="vehicles-grid">
+
+      <div class="vehicle-card reveal delay-1" data-color="#f5a623">
+        <div class="vehicle-card-header" style="background: linear-gradient(135deg,#2a1a00,#5a3800);">
+          <div class="vehicle-emoji">🛺</div>
+          <div class="vehicle-name">Auto Baba</div>
+          <div class="vehicle-type">3-wheel autorickshaw · Balanced starter</div>
+        </div>
+        <div class="vehicle-card-body">
+          <div class="stat-row">
+            <span>Speed</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:40%; background:#f5a623;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Handling</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:55%; background:#f5a623;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Jugaad</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:45%; background:#f5a623;"></div></div>
+          </div>
+          <div class="vehicle-desc">The classic yellow-green auto. Nimble in tight spots, surprisingly aggressive when pushed. Every gully's first racer.</div>
+          <button class="select-btn" style="--btn-color: #f5a623;">SELECT RIDE</button>
+        </div>
+      </div>
+
+      <div class="vehicle-card reveal delay-2" data-color="#5dbf2a">
+        <div class="vehicle-card-header" style="background: linear-gradient(135deg,#0d2a00,#1e5200);">
+          <div class="vehicle-emoji">🚜</div>
+          <div class="vehicle-name">Khet King</div>
+          <div class="vehicle-type">Farm tractor · Slow but unstoppable</div>
+        </div>
+        <div class="vehicle-card-body">
+          <div class="stat-row">
+            <span>Speed</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:15%; background:#5dbf2a;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Handling</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:25%; background:#5dbf2a;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Jugaad</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:90%; background:#5dbf2a;"></div></div>
+          </div>
+          <div class="vehicle-desc">What it lacks in speed, it makes up in pure intimidation. Nothing stops the Khet King. Not cones, not buses, not anything.</div>
+          <button class="select-btn" style="--btn-color: #5dbf2a;">SELECT RIDE</button>
+        </div>
+      </div>
+
+      <div class="vehicle-card reveal delay-3" data-color="#29c3ff">
+        <div class="vehicle-card-header" style="background: linear-gradient(135deg,#001a2a,#003a5c);">
+          <div class="vehicle-emoji">⚡</div>
+          <div class="vehicle-name">Bijli Rikshaw</div>
+          <div class="vehicle-type">E-rickshaw · Fast turns, fragile</div>
+        </div>
+        <div class="vehicle-card-body">
+          <div class="stat-row">
+            <span>Speed</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:70%; background:#29c3ff;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Handling</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:80%; background:#29c3ff;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Jugaad</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:30%; background:#29c3ff;"></div></div>
+          </div>
+          <div class="vehicle-desc">Silent. Swift. Electric. Slips through traffic like a ghost. But one heavy hit and it's sparks and prayers.</div>
+          <button class="select-btn" style="--btn-color: #29c3ff;">SELECT RIDE</button>
+        </div>
+      </div>
+
+      <div class="vehicle-card reveal delay-4" data-color="#ff4822">
+        <div class="vehicle-card-header" style="background: linear-gradient(135deg,#2a0500,#5c1000);">
+          <div class="vehicle-emoji">🚛</div>
+          <div class="vehicle-name">Jugaad Truck</div>
+          <div class="vehicle-type">Improvised flatbed · Max chaos</div>
+        </div>
+        <div class="vehicle-card-body">
+          <div class="stat-row">
+            <span>Speed</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:45%; background:#ff4822;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Handling</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:20%; background:#ff4822;"></div></div>
+          </div>
+          <div class="stat-row">
+            <span>Jugaad</span>
+            <div class="stat-bar"><div class="stat-fill" style="width:95%; background:#ff4822;"></div></div>
+          </div>
+          <div class="vehicle-desc">A road weapon assembled from parts unknown. Covered in slogans, run on desperation. For players who prefer maximum chaos.</div>
+          <button class="select-btn" style="--btn-color: #ff4822;">SELECT RIDE</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section" id="features">
+    <div class="features-bg-pattern"></div>
+    <div class="section-label">FEATURES</div>
+    <h2 class="section-title reveal">WHY JUGAAD <span class="accent">RACING</span>?</h2>
+
+    <div class="features-grid">
+
+      <div class="feature-card fc-large reveal delay-1">
+        <div class="fc-number">01</div>
+        <h3>Desi Traffic Engine</h3>
+        <p>Our proprietary traffic AI simulates real Indian roads — cows, potholes, wedding processions, wrong-way bikers, and everything in between. No two races are ever the same.</p>
+        <div class="fc-tag">🚦 TRAFFIC AI</div>
+      </div>
+
+      <div class="feature-card reveal delay-2">
+        <div class="fc-number">02</div>
+        <h3>Jugaad Upgrades</h3>
+        <p>Bolt on a jet engine. Weld spikes to your tyres. Every upgrade is gloriously impractical. That's the jugaad way.</p>
+        <div class="fc-tag">🔧 UPGRADES</div>
+      </div>
+
+      <div class="feature-card reveal delay-3">
+        <div class="fc-number">03</div>
+        <h3>Career Mode</h3>
+        <p>Start as a nobody in a gully. Rise through the ranks. Unlock legendary status in 50+ insane races across India.</p>
+        <div class="fc-tag">🏆 50+ RACES</div>
+      </div>
+
+      <div class="feature-card fc-large reveal delay-4">
+        <div class="fc-number">04</div>
+        <h3>Global Leaderboards</h3>
+        <p>Compete against players worldwide. Daily challenges, weekly tournaments, and exclusive rewards for the true Jugaad Legends who dominate the charts.</p>
+        <div class="fc-tag">🌍 GLOBAL RANKINGS</div>
+      </div>
+
+      <div class="feature-card reveal delay-5">
+        <div class="fc-number">05</div>
+        <h3>Honk Mechanics</h3>
+        <p>Build your horn meter. Deploy the legendary sonic honk at critical moments. Peak Indian driving energy.</p>
+        <div class="fc-tag">📯 UNIQUE SYSTEM</div>
+      </div>
+
+      <div class="feature-card reveal delay-6">
+        <div class="fc-number">06</div>
+        <h3>Free to Play</h3>
+        <p>Completely free download on Google Play and the App Store. No pay-to-win nonsense. Just jugaad skill.</p>
+        <div class="fc-tag">💯 FREE</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LEADERBOARD SECTION -->
+  <section class="leaderboard-section" id="leaderboard">
+    <div class="section-label">LEADERBOARD</div>
+    <h2 class="section-title reveal">INDIA'S FASTEST <span class="accent">LEGENDS</span></h2>
+
+    <div class="lb-container reveal delay-1">
+      <div class="lb-filters">
+        <button class="lb-filter active">Global</button>
+        <button class="lb-filter">India</button>
+        <button class="lb-filter">Weekly</button>
+        <button class="lb-filter">All Time</button>
+      </div>
+      <div class="lb-table">
+        <div class="lb-row lb-gold">
+          <div class="lb-rank">🥇</div>
+          <div class="lb-name">RDX_ROHIT</div>
+          <div class="lb-vehicle">🛺 Auto Baba</div>
+          <div class="lb-score">1,24,850</div>
+          <div class="lb-badge gold-badge">LEGEND</div>
+        </div>
+        <div class="lb-row lb-silver">
+          <div class="lb-rank">🥈</div>
+          <div class="lb-name">STREET_KING</div>
+          <div class="lb-vehicle">🚛 Jugaad Truck</div>
+          <div class="lb-score">1,18,340</div>
+          <div class="lb-badge silver-badge">MASTER</div>
+        </div>
+        <div class="lb-row lb-bronze">
+          <div class="lb-rank">🥉</div>
+          <div class="lb-name">HORN_HERO</div>
+          <div class="lb-vehicle">⚡ Bijli Rikshaw</div>
+          <div class="lb-score">99,999</div>
+          <div class="lb-badge bronze-badge">PRO</div>
+        </div>
+        <div class="lb-row">
+          <div class="lb-rank">4</div>
+          <div class="lb-name">SPEED_DEMON</div>
+          <div class="lb-vehicle">🚜 Khet King</div>
+          <div class="lb-score">87,420</div>
+          <div class="lb-badge">RACER</div>
+        </div>
+        <div class="lb-row">
+          <div class="lb-rank">5</div>
+          <div class="lb-name">NITRO_NINJA</div>
+          <div class="lb-vehicle">🛺 Auto Baba</div>
+          <div class="lb-score">76,180</div>
+          <div class="lb-badge">RACER</div>
+        </div>
+        <div class="lb-row lb-you-row">
+          <div class="lb-rank">–</div>
+          <div class="lb-name">YOU?</div>
+          <div class="lb-vehicle">Start Racing</div>
+          <div class="lb-score">???</div>
+          <div class="lb-badge you-badge">JOIN NOW</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD SECTION -->
+  <section class="download-section" id="download">
+    <div class="download-bg">
+      <div class="dl-road"></div>
+    </div>
+    <div class="download-content">
+      <div class="dl-badge reveal">🏁 FREE DOWNLOAD</div>
+      <h2 class="dl-title reveal delay-1">BECOME THE<br/><span class="dl-accent">JUGAAD LEGEND</span></h2>
+      <p class="dl-sub reveal delay-2">Join millions of racers. No rules. No mercy. Only Jugaad.</p>
+
+      <div class="dl-btns reveal delay-3">
+        <a href="#" class="dl-store-btn">
+          <div class="store-icon">▶</div>
+          <div>
+            <small>GET IT ON</small>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+        <a href="#" class="dl-store-btn">
+          <div class="store-icon apple-icon">🍎</div>
+          <div>
+            <small>Download on the</small>
+            <strong>App Store</strong>
+          </div>
+        </a>
+      </div>
+
+      <div class="dl-stats reveal delay-4">
+        <div class="dl-stat">
+          <strong>4.8★</strong>
+          <span>Rating</span>
+        </div>
+        <div class="dl-divider"></div>
+        <div class="dl-stat">
+          <strong>10M+</strong>
+          <span>Downloads</span>
+        </div>
+        <div class="dl-divider"></div>
+        <div class="dl-stat">
+          <strong>FREE</strong>
+          <span>To Play</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <span class="logo-jugaad">JUGAAD</span>
+        <span class="logo-racing">RACING</span>
+        <p>No Rules. Only Jugaad.</p>
+      </div>
+      <div class="footer-links">
+        <div class="fl-col">
+          <strong>Game</strong>
+          <a href="#features">Features</a>
+          <a href="#vehicles">Vehicles</a>
+          <a href="#gameplay">Gameplay</a>
+          <a href="#leaderboard">Leaderboard</a>
+        </div>
+        <div class="fl-col">
+          <strong>Support</strong>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Report a Bug</a>
+        </div>
+        <div class="fl-col">
+          <strong>Follow Us</strong>
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Twitter / X</a>
+          <a href="#">Discord</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Jugaad Racing. Built for chaos. Rated 13+ Teen Players.</span>
+      <span class="footer-horn">📯 HORN OK PLEASE</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
